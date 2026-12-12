@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calculator</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display">
+            <div id="previous-operand" class="previous-operand"></div>
+            <div id="current-operand" class="current-operand">0</div>
+        </div>
+
+        <!-- CSS Grid Button Layout -->
+        <div class="buttons-grid">
+            <button id="clear-btn" class="span-two action-btn">C</button>
+            <button id="delete-btn" class="action-btn">DEL</button>
+            <button class="operator-btn" data-operator="÷">÷</button>
+
+            <button class="number-btn" data-number="7">7</button>
+            <button class="number-btn" data-number="8">8</button>
+            <button class="number-btn" data-number="9">9</button>
+            <button class="operator-btn" data-operator="×">×</button>
+
+            <button class="number-btn" data-number="4">4</button>
+            <button class="number-btn" data-number="5">5</button>
+            <button class="number-btn" data-number="6">6</button>
+            <button class="operator-btn" data-operator="−">−</button>
+
+            <button class="number-btn" data-number="1">1</button>
+            <button class="number-btn" data-number="2">2</button>
+            <button class="number-btn" data-number="3">3</button>
+            <button class="operator-btn" data-operator="+">+</button>
+
+            <button class="number-btn span-two" data-number="0">0</button>
+            <button class="number-btn" data-number=".">.</button>
+            <button id="equals-btn" class="equals-btn">=</button>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
